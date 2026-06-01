@@ -1,0 +1,236 @@
+HTML
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KVA SMP | Premium Network</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Poppins,sans-serif;background:#070b14;color:#fff;overflow-x:hidden}
+body::before{
+content:"";position:fixed;inset:0;
+background:
+radial-gradient(circle at 20% 20%,rgba(115,91,242,.35),transparent 30%),
+radial-gradient(circle at 80% 40%,rgba(0,255,255,.15),transparent 30%),
+radial-gradient(circle at 50% 80%,rgba(255,0,255,.15),transparent 30%);
+z-index:-1}
+
+.marquee-container { background: #735bf2; color: white; padding: 8px 0; font-size: 0.95rem; font-weight: 600; position: fixed; top: 0; width: 100%; z-index: 100; box-shadow: 0 2px 10px rgba(115,91,242,0.5); }
+nav {position:fixed;width:100%;top:35px;background:rgba(8,12,22,.8);backdrop-filter:blur(15px);padding:18px;display:flex;justify-content:center;gap:30px;z-index:99; border-bottom: 1px solid rgba(255,255,255,0.05);}
+nav a{color:white;text-decoration:none;font-weight:600;transition:0.3s;}
+nav a:hover{color:#735bf2;}
+
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px; flex-direction: column;}
+.hero h1{font-family:Orbitron,sans-serif;font-size:5rem;text-shadow:0 0 25px #735bf2; margin-bottom: 10px;}
+.hero p{font-size:1.3rem;margin:10px 0 30px 0; color: #d1d5db;}
+
+/* Sunucu Durum Rozetleri */
+.status-badge { display: inline-block; padding: 12px 25px; background: rgba(0, 0, 0, 0.6); border-radius: 50px; font-weight: bold; font-size: 1.1rem; margin-bottom: 30px; backdrop-filter: blur(5px); }
+.online { border: 1px solid #55ff55; color: #55ff55; box-shadow: 0 0 15px rgba(85,255,85,0.3); }
+.offline { border: 1px solid #ff5555; color: #ff5555; box-shadow: 0 0 15px rgba(255,85,85,0.3); }
+
+.btn{display:inline-block;padding:15px 30px;border-radius:15px;background:#735bf2;color:white;text-decoration:none;font-weight:600;box-shadow:0 0 25px rgba(115,91,242,0.6); transition: 0.3s; border: none; cursor: pointer; font-size: 1rem;}
+.btn:hover{transform: translateY(-3px); box-shadow:0 0 35px rgba(115,91,242,0.9);}
+
+.section{padding:100px 20px}
+.container{max-width:1200px;margin:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px}
+.card{
+background:rgba(255,255,255,.04);
+border:1px solid rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+padding:30px;border-radius:24px;
+transition:.4s; text-align: center;}
+.card:hover{transform:translateY(-10px); background:rgba(255,255,255,.08); border-color: #735bf2;}
+.card h3{font-family:Orbitron,sans-serif; font-size: 1.6rem; margin-bottom: 15px;}
+.card ul { text-align: left; list-style: none; margin: 15px 0; font-size: 0.95rem; color: #cbd5e1; }
+.card ul li { margin-bottom: 8px; }
+.price{font-size:2.5rem;color:#9f8cff; font-weight: 700; margin-top: 15px; font-family: Orbitron, sans-serif;}
+.duration { font-size: 0.9rem; color: #a78bfa; font-weight: bold; }
+h2{text-align:center;margin-bottom:50px;font-size:3rem; font-family:Orbitron,sans-serif; text-shadow:0 0 15px rgba(115,91,242,0.5);}
+.ipbox{text-align:center;margin-top:40px; background: rgba(0,0,0,0.4); padding: 25px; border-radius: 20px; border: 1px solid rgba(115,91,242,0.3);}
+.ipbox h3{color: #a78bfa; margin-bottom: 10px;}
+footer{text-align:center;padding:40px;background:#05070d; border-top: 1px solid rgba(255,255,255,0.05);}
+.glow{color:#9f8cff; font-size: 1.4rem; font-weight: bold; letter-spacing: 1px;}
+</style>
+</head>
+<body>
+
+<div class="marquee-container">
+    <marquee scrollamount="8">🎉 KVA SMP 1.21.1 Aktif! Rütbe özellikleri güncellendi, hemen aramıza katıl! IP: KVASMP1717.aternos.me:44532 🎉</marquee>
+</div>
+
+<nav>
+<a href="#home">Ana Sayfa</a>
+<a href="#ranks">Rütbeler & Özellikler</a>
+<a href="#market">Market</a>
+<a href="#channels">Kanallar</a>
+<a href="#discord">Discord</a>
+</nav>
+
+<section class="hero" id="home">
+<div>
+<h1>KVA SMP</h1>
+<p>Türkiye'nin Yeni Nesil Minecraft Survival Deneyimi</p>
+
+<div class="status-badge online">
+    🟢 Sunucu Aktif
+</div>
+<br>
+
+<a class="btn" href="#discord">Hemen Katıl</a>
+
+<div class="ipbox">
+<h3>Sunucu IP Adresi</h3>
+<p id="ip" class="glow">KVASMP1717.aternos.me:44532</p>
+<br>
+<button class="btn" onclick="copyIP()">IP Adresini Kopyala</button>
+</div>
+</div>
+</section>
+
+<section class="section" id="ranks">
+<div class="container">
+<h2>Rütbe Özellikleri</h2>
+<div class="cards">
+    <div class="card">
+        <h3 style="color: #55ff55;">VIP</h3>
+        <ul>
+            <li>🛡️ Koruma II Seti</li>
+            <li>🏠 1x Sethome Hakkı</li>
+            <li>👤 1x Skin Değiştirme Hakkı</li>
+            <li>💰 +150.000 Coin Hediyesi</li>
+            <li>🗺️ RTP Bekleme Süresi: 25sn</li>
+            <li>🎁 Günlük Ödül Erişimi</li>
+        </ul>
+    </div>
+    <div class="card">
+        <h3 style="color: #55ffff;">VIP+</h3>
+        <ul>
+            <li>🛡️ Koruma III Seti</li>
+            <li>🏠 2x Sethome Hakkı</li>
+            <li>👤 2x Skin Değiştirme Hakkı</li>
+            <li>⚙️ /repair (Tamir) Komutu</li>
+            <li>💰 +250.000 Coin Hediyesi</li>
+            <li>🗺️ RTP Bekleme Süresi: 20sn</li>
+            <li>🎁 Günlük Ödül Erişimi</li>
+        </ul>
+    </div>
+    <div class="card">
+        <h3 style="color: #ff55ff;">MVP</h3>
+        <ul>
+            <li>🛡️ Koruma IV Seti</li>
+            <li>🏠 2x Sethome Hakkı</li>
+            <li>👤 2x Skin Değiştirme Hakkı</li>
+            <li>🎨 Renkli Sohbet Kullanımı</li>
+            <li>🏷️ Özel Sohbet Tagı</li>
+            <li>💰 +400.000 Coin Hediyesi</li>
+            <li>🗺️ RTP Bekleme Süresi: 15sn</li>
+        </ul>
+    </div>
+    <div class="card">
+        <h3 style="color: #ffaa00;">MVP+</h3>
+        <ul>
+            <li>🛡️ Koruma V Seti</li>
+            <li>🏠 3x Sethome Hakkı</li>
+            <li>👤 3x Skin Değiştirme Hakkı</li>
+            <li>🗿 Özel Totem Özelliği</li>
+            <li>✨ Özel Görsel Efektler</li>
+            <li>💰 +600.000 Coin Hediyesi</li>
+            <li>🗺️ RTP Bekleme Süresi: 12sn</li>
+        </ul>
+    </div>
+    <div class="card">
+        <h3 style="color: #ff5555;">RVIP</h3>
+        <ul>
+            <li>🛡️ Koruma VI Seti</li>
+            <li>🏠 4x Sethome Hakkı</li>
+            <li>👤 4x Skin Değiştirme Hakkı</li>
+            <li>⚙️ /repair ve Renkli Sohbet</li>
+            <li>🗿 Özel Totem & Efektler</li>
+            <li>💰 +800.000 Coin Hediyesi</li>
+            <li>🗺️ RTP Bekleme Süresi: 10sn</li>
+        </ul>
+    </div>
+    <div class="card">
+        <h3 style="color: #00aaaa;">RVIP+</h3>
+        <ul>
+            <li>🛡️ Koruma VII Seti</li>
+            <li>🏠 5x Sethome Hakkı</li>
+            <li>👤 5x Skin Değiştirme Hakkı</li>
+            <li>💎 Tüm VIP Özelliklerine Tam Erişim</li>
+            <li>💰 +1.000.000 Coin Hediyesi</li>
+            <li>🗺️ RTP Bekleme Süresi: 8sn</li>
+            <li>🌟 Sunucunun En Elit Rolü!</li>
+        </ul>
+    </div>
+</div>
+</div>
+</section>
+
+<section class="section" id="market">
+<div class="container">
+<h2>Market</h2>
+<div class="cards">
+<div class="card"><h3>VIP</h3><p class="duration">Süre: 30 Gün</p><div class="price">30₺</div></div>
+<div class="card"><h3>VIP+</h3><p class="duration" style="color:#ff5555;">Süre: 40 Gün</p><div class="price">60₺</div></div>
+<div class="card"><h3>MVP</h3><p class="duration">Süre: 30 Gün</p><div class="price">100₺</div></div>
+<div class="card"><h3>MVP+</h3><p class="duration">Süre: 30 Gün</p><div class="price">150₺</div></div>
+<div class="card"><h3>RVIP</h3><p class="duration">Süre: 30 Gün</p><div class="price">250₺</div></div>
+<div class="card"><h3>RVIP+</h3><p class="duration">Süre: 30 Gün</p><div class="price">400₺</div></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="channels">
+<div class="container">
+<h2>Kanallarımız</h2>
+<div class="cards">
+    <div class="card" style="border: 2px solid #ff0000; box-shadow: 0 0 20px rgba(255,0,0,0.2); background: rgba(255,0,0,0.02);">
+        <h3 style="color: #ff0000; font-family: Orbitron, sans-serif;">RealKeremK</h3>
+        <p style="color: #ff8888; font-weight: bold; font-size: 0.9rem; margin-bottom: 10px;">RESMİ YOUTUBE KANALI</p>
+        <p>Sunucumuzun kurucusu ve ana içerik üreticisi.</p>
+        <a class="btn" href="https://www.youtube.com/@RealKeremK" target="_blank" style="background: #ff0000; box-shadow: 0 0 20px rgba(255,0,0,0.4); margin-top: 20px;">Abone Ol</a>
+    </div>
+    <div class="card">
+        <h3 style="font-family: Orbitron, sans-serif;">KVA Kesitleri</h3>
+        <p style="color: #735bf2; font-weight: bold; font-size: 0.9rem; margin-bottom: 10px;">DESTEKLENEN KANAL</p>
+        <p>Sunucumuzdan en eğlenceli ve heyecanlı kesitler bu kanalda!</p>
+        <a class="btn" href="https://www.youtube.com/@kvakesitleriofficial" target="_blank" style="background: transparent; border: 1px solid #735bf2; box-shadow: none; margin-top: 20px;">Kanalı İncele</a>
+    </div>
+    <div class="card">
+        <h3 style="font-family: Orbitron, sans-serif;">mustakbelzabit</h3>
+        <p style="color: #735bf2; font-weight: bold; font-size: 0.9rem; margin-bottom: 10px;">DESTEKLENEN KANAL</p>
+        <p>Topluluğumuzun parçası olan desteklenen resmi yayıncı.</p>
+        <a class="btn" href="https://www.youtube.com/@mustakbelzabit" target="_blank" style="background: transparent; border: 1px solid #735bf2; box-shadow: none; margin-top: 20px;">Kanalı İncele</a>
+    </div>
+</div>
+</div>
+</section>
+
+<section class="section" id="discord">
+<div class="container">
+<h2>Discord Topluluğu</h2>
+<div class="card" style="text-align:center; max-width: 600px; margin: 0 auto;">
+<h3 style="color: #735bf2;">Destek • Etkinlikler • Duyurular</h3>
+<p style="margin:20px 0; font-size: 1.1rem;">Rütbe satın alımları, destek talepleri ve çekilişler için resmi topluluk sunucumuza davetlisiniz.</p>
+<a class="btn" href="https://discord.gg/seninlinkin" target="_blank" style="background: #5865F2; box-shadow: 0 0 20px rgba(88,101,242,0.5);">Discord'a Katıl</a>
+</div>
+</div>
+</section>
+
+<footer>
+© 2026 KVA SMP Premium Network | Tüm Hakları Saklıdır.
+</footer>
+
+<script>
+function copyIP(){
+    navigator.clipboard.writeText("KVASMP1717.aternos.me:44532");
+    alert('IP Adresi Başarıyla Kopyalandı!');
+}
+</script>
+
+</body>
+</html>
