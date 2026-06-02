@@ -1,14 +1,26 @@
-HTML
 <!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KVA SMP | Premium Network</title>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght=500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Poppins,sans-serif;background:#070b14;color:#fff;overflow-x:hidden}
+html { scroll-behavior: smooth; }
+
+/* 🎯 %100 ÇALIŞAN GÖMÜLÜ MINECRAFT CROSSHAIR İMLECİ */
+body {
+    font-family:Poppins,sans-serif;
+    background:#070b14;
+    color:#fff;
+    overflow-x:hidden;
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='square' stroke-linejoin='miter'%3E%3Cline x1='12' y1='4' x2='12' y2='20'/%3E%3Cline x1='4' y1='12' x2='20' y2='12'/%3E%3Crect x='11' y='11' width='2' height='2' fill='white' stroke='none'/%3E%3C/svg%3E") 12 12, auto !important;
+}
+a, button, .faq-question, .card, .rules-container button, .crate-area {
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23735bf2' stroke-width='2' stroke-linecap='square' stroke-linejoin='miter'%3E%3Cline x1='12' y1='4' x2='12' y2='20'/%3E%3Cline x1='4' y1='12' x2='20' y2='12'/%3E%3Crect x='11' y='11' width='2' height='2' fill='%23735bf2' stroke='none'/%3E%3C/svg%3E") 12 12, pointer !important;
+}
+
 body::before{
 content:"";position:fixed;inset:0;
 background:
@@ -17,21 +29,24 @@ radial-gradient(circle at 80% 40%,rgba(0,255,255,.15),transparent 30%),
 radial-gradient(circle at 50% 80%,rgba(255,0,255,.15),transparent 30%);
 z-index:-1}
 
-.marquee-container { background: #735bf2; color: white; padding: 8px 0; font-size: 0.95rem; font-weight: 600; position: fixed; top: 0; width: 100%; z-index: 100; box-shadow: 0 2px 10px rgba(115,91,242,0.5); }
-nav {position:fixed;width:100%;top:35px;background:rgba(8,12,22,.8);backdrop-filter:blur(15px);padding:18px;display:flex;justify-content:center;gap:30px;z-index:99; border-bottom: 1px solid rgba(255,255,255,0.05);}
-nav a{color:white;text-decoration:none;font-weight:600;transition:0.3s;}
-nav a:hover{color:#735bf2;}
+/* Modern CSS Kayan Yazı */
+.marquee-container { background: #735bf2; color: white; padding: 8px 0; font-size: 0.95rem; font-weight: 600; position: fixed; top: 0; width: 100%; z-index: 100; box-shadow: 0 2px 10px rgba(115,91,242,0.5); overflow: hidden; white-space: nowrap; }
+.marquee-text { display: inline-block; animation: kaydir 25s linear infinite; padding-left: 100%; }
+@keyframes kaydir { 0% { transform: translate3d(0, 0, 0); } 100% { transform: translate3d(-100%, 0, 0); } }
 
-.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px; flex-direction: column;}
+nav {position:fixed;width:100%;top:35px;background:rgba(8,12,22,.8);backdrop-filter:blur(15px);padding:18px;display:flex;justify-content:center;gap:25px;z-index:99; border-bottom: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap;}
+nav a{color:white;text-decoration:none;font-weight:600;transition:0.3s; font-size: 0.95rem;}
+nav a:hover { color:#735bf2; text-shadow: 0 0 10px #735bf2; }
+
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:140px 20px 40px 20px; flex-direction: column;}
 .hero h1{font-family:Orbitron,sans-serif;font-size:5rem;text-shadow:0 0 25px #735bf2; margin-bottom: 10px;}
+@media (max-width: 768px) { .hero h1 { font-size: 3rem; } nav { gap: 12px; padding: 12px; top: 38px; } .section { padding: 60px 15px; } }
 .hero p{font-size:1.3rem;margin:10px 0 30px 0; color: #d1d5db;}
 
-/* Sunucu Durum Rozetleri */
 .status-badge { display: inline-block; padding: 12px 25px; background: rgba(0, 0, 0, 0.6); border-radius: 50px; font-weight: bold; font-size: 1.1rem; margin-bottom: 30px; backdrop-filter: blur(5px); }
 .online { border: 1px solid #55ff55; color: #55ff55; box-shadow: 0 0 15px rgba(85,255,85,0.3); }
-.offline { border: 1px solid #ff5555; color: #ff5555; box-shadow: 0 0 15px rgba(255,85,85,0.3); }
 
-.btn{display:inline-block;padding:15px 30px;border-radius:15px;background:#735bf2;color:white;text-decoration:none;font-weight:600;box-shadow:0 0 25px rgba(115,91,242,0.6); transition: 0.3s; border: none; cursor: pointer; font-size: 1rem;}
+.btn{display:inline-block;padding:15px 30px;border-radius:15px;background:#735bf2;color:white;text-decoration:none;font-weight:600;box-shadow:0 0 25px rgba(115,91,242,0.6); transition: 0.3s; border: none; font-size: 1rem;}
 .btn:hover{transform: translateY(-3px); box-shadow:0 0 35px rgba(115,91,242,0.9);}
 
 .section{padding:100px 20px}
@@ -50,8 +65,43 @@ transition:.4s; text-align: center;}
 .price{font-size:2.5rem;color:#9f8cff; font-weight: 700; margin-top: 15px; font-family: Orbitron, sans-serif;}
 .duration { font-size: 0.9rem; color: #a78bfa; font-weight: bold; }
 h2{text-align:center;margin-bottom:50px;font-size:3rem; font-family:Orbitron,sans-serif; text-shadow:0 0 15px rgba(115,91,242,0.5);}
+
 .ipbox{text-align:center;margin-top:40px; background: rgba(0,0,0,0.4); padding: 25px; border-radius: 20px; border: 1px solid rgba(115,91,242,0.3);}
 .ipbox h3{color: #a78bfa; margin-bottom: 10px;}
+
+/* 🎁 GÜNLÜK KASA SİMÜLATÖRÜ STİLLERİ */
+.crate-area { max-width: 600px; margin: 0 auto; background: rgba(255,255,255,0.02); border: 2px dashed rgba(115,91,242,0.4); border-radius: 20px; padding: 40px 20px; text-align: center; position: relative; overflow: hidden; }
+.crate-animation { font-size: 4.5rem; margin-bottom: 20px; display: inline-block; transition: 0.5s; }
+.crate-shake { animation: salla 0.5s infinite; }
+@keyframes salla { 0% { transform: rotate(0deg); } 20% { transform: rotate(-10deg); } 40% { transform: rotate(10deg); } 60% { transform: rotate(-10deg); } 80% { transform: rotate(10deg); } 100% { transform: rotate(0deg); } }
+.reward-text { font-size: 1.2rem; font-weight: bold; color: #55ff55; margin-top: 15px; min-height: 30px; text-shadow: 0 0 10px rgba(85,255,85,0.3); line-height: 1.5; }
+
+/* 🛠️ DÜZELTİLEN SSS AKORDEON STİLLERİ */
+.faq-container { max-width: 850px; margin: 0 auto; display: flex; flex-direction: column; gap: 15px; }
+.faq-item { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: 15px; overflow: hidden; transition: 0.3s; }
+.faq-question { padding: 20px; font-weight: 600; display: flex; justify-content: space-between; align-items: center; background: rgba(255,255,255,0.01); user-select: none; }
+.faq-question:hover { background: rgba(115,91,242,0.1); color: #a78bfa; }
+.faq-answer { padding: 0 20px; max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out, padding 0.3s ease-out; color: #cbd5e1; font-size: 0.95rem; line-height: 1.6; border-top: 0 solid rgba(255,255,255,0.05); text-align: left; }
+.faq-item.active .faq-answer { padding: 20px; max-height: 500px; border-top-width: 1px; } /* max-height yükseltildi, yazılar asla kesilmez */
+.faq-icon { transition: 0.3s; font-weight: bold; color: #735bf2; }
+.faq-item.active .faq-icon { transform: rotate(45deg); }
+
+/* Kurallar Stili */
+.rules-container { max-width: 900px; margin: 0 auto; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 20px; padding: 20px; }
+.rules-content { display: none; text-align: left; margin-top: 20px; max-height: 400px; overflow-y: auto; padding-right: 15px; background: rgba(0,0,0,0.2); border-radius: 12px; padding: 20px; border-left: 3px solid #735bf2;}
+.rules-content::-webkit-scrollbar { width: 6px; }
+.rules-content::-webkit-scrollbar-thumb { background: #735bf2; border-radius: 10px; }
+.rule-item { font-size: 0.9rem; color: #cbd5e1; margin-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.03); padding-bottom: 8px; }
+.rule-item strong { color: #9f8cff; }
+
+/* 🛡️ MC BAŞARI KUTUSU STİLLERİ */
+.achievement { position: fixed; bottom: -100px; right: 20px; background: #212121; border: 4px solid #424242; border-radius: 4px; padding: 12px 20px; display: flex; align-items: center; gap: 15px; z-index: 1000; box-shadow: 0 5px 15px rgba(0,0,0,0.5); transition: bottom 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+.achievement.show { bottom: 20px; }
+.achievement-icon { font-size: 2rem; }
+.achievement-text { display: flex; flex-direction: column; }
+.ach-title { color: #55ff55; font-weight: bold; font-size: 0.9rem; letter-spacing: 1px; }
+.ach-desc { color: #ffffff; font-size: 1rem; font-weight: 600; }
+
 footer{text-align:center;padding:40px;background:#05070d; border-top: 1px solid rgba(255,255,255,0.05);}
 .glow{color:#9f8cff; font-size: 1.4rem; font-weight: bold; letter-spacing: 1px;}
 </style>
@@ -59,15 +109,18 @@ footer{text-align:center;padding:40px;background:#05070d; border-top: 1px solid 
 <body>
 
 <div class="marquee-container">
-    <marquee scrollamount="8">🎉 KVA SMP 1.21.1 Aktif! Rütbe özellikleri güncellendi, hemen aramıza katıl! IP: KVASMP1717.aternos.me:44532 🎉</marquee>
+    <div class="marquee-text">🎉 KVA SMP 1.21.1 Aktif! Rütbe özellikleri güncellendi, hemen aramıza katıl! IP: KVASMP1717.aternos.me:44532 🎉</div>
 </div>
 
 <nav>
 <a href="#home">Ana Sayfa</a>
-<a href="#ranks">Rütbeler & Özellikler</a>
+<a href="#ranks">Rütbeler</a>
+<a href="#crates">Kasa Aç</a>
 <a href="#market">Market</a>
 <a href="#channels">Kanallar</a>
 <a href="#discord">Discord</a>
+<a href="#faq">SSS</a>
+<a href="#rules">Kurallar</a>
 </nav>
 
 <section class="hero" id="home">
@@ -80,13 +133,13 @@ footer{text-align:center;padding:40px;background:#05070d; border-top: 1px solid 
 </div>
 <br>
 
-<a class="btn" href="#discord">Hemen Katıl</a>
+<a class="btn" href="https://discord.gg/pc3hv5GduC" target="_blank">Hemen Katıl</a>
 
 <div class="ipbox">
 <h3>Sunucu IP Adresi</h3>
 <p id="ip" class="glow">KVASMP1717.aternos.me:44532</p>
 <br>
-<button class="btn" onclick="copyIP()">IP Adresini Kopyala</button>
+<button class="btn" id="copyBtn" onclick="copyIP()">IP Adresini Kopyala</button>
 </div>
 </div>
 </section>
@@ -170,6 +223,20 @@ footer{text-align:center;padding:40px;background:#05070d; border-top: 1px solid 
 </div>
 </section>
 
+<!-- 🎁 GÜNCELLEME: 24 SAATTE BİR AÇILAN ŞANS KASASI -->
+<section class="section" id="crates">
+<div class="container">
+<h2>Şans Kasası Simülatörü</h2>
+<div class="crate-area">
+    <div id="crate-img" class="crate-animation">🧰</div>
+    <h3>KVA Günlük Şans Kasası</h3>
+    <p style="color:#cbd5e1; margin:10px 0 20px 0;">Her 24 saatte bir şansını deneyerek harika ödüller kazanabilirsin!</p>
+    <button class="btn" onclick="openCrate()">Kasayı Aç 🔑</button>
+    <div id="reward-output" class="reward-text"></div>
+</div>
+</div>
+</section>
+
 <section class="section" id="market">
 <div class="container">
 <h2>Market</h2>
@@ -215,11 +282,69 @@ footer{text-align:center;padding:40px;background:#05070d; border-top: 1px solid 
 <h2>Discord Topluluğu</h2>
 <div class="card" style="text-align:center; max-width: 600px; margin: 0 auto;">
 <h3 style="color: #735bf2;">Destek • Etkinlikler • Duyurular</h3>
-<p style="margin:20px 0; font-size: 1.1rem;">Rütbe satın alımları, destek talepleri ve çekilişler için resmi topluluk sunucumuza davetlisiniz.</p>
-<a class="btn" href="https://discord.gg/seninlinkin" target="_blank" style="background: #5865F2; box-shadow: 0 0 20px rgba(88,101,242,0.5);">Discord'a Katıl</a>
+<p style="margin:20px 0; font-size: 1.1rem;">Rütbe satın alımları, destek talespleri ve çekilişler için resmi topluluk sunucumuza davetlisiniz.</p>
+<a class="btn" href="https://discord.gg/pc3hv5GduC" target="_blank" style="background: #5865F2; box-shadow: 0 0 20px rgba(88,101,242,0.5);">Discord'a Katıl</a>
 </div>
 </div>
 </section>
+
+<section class="section" id="faq">
+<div class="container">
+<h2>Sıkça Sorulan Sorular</h2>
+<div class="faq-container">
+    <div class="faq-item"><div class="faq-question"><span>1. Sunucunun ana sürümü nedir?</span><span class="faq-icon">+</span></div><div class="faq-answer">KVA SMP ana sürümü 1.21.1'dir. En iyi ve hatasız performans için sunucuya direkt bu sürümle bağlanmanız şiddetle önerilir.</div></div>
+    <div class="faq-item"><div class="faq-question"><span>2. Orijinal (Premium) Minecraft hesabım yok, girebilir miyim?</span><span class="faq-icon">+</span></div><div class="faq-answer">Evet, sunucumuz Cracked (TLauncher vb.) girişlerine tamamen açıktır. Orijinal hesabınız olmasa da kayıt olup oynayabilirsiniz.</div></div>
+    <div class="faq-item"><div class="faq-question"><span>3. Sunucuya telefon veya tabletten (Bedrock) giriş var mı?</span><span class="faq-icon">+</span></div><div class="faq-answer">Hayır, sunucumuz şu an için sadece PC (Java Edition) oyuncularına hizmet vermektedir. Mobil girişler desteklenmez.</div></div>
+    <div class="faq-item"><div class="faq-question"><span>4. Sunucu kapandı, nasıl açtırabilirim?</span><span class="faq-icon">+</span></div><div class="faq-answer">Sunucumuz Aternos altyapısındadır. Eğer içeride hiç oyuncu kalmazsa otomatik kapanır. Discord sunucumuza gelerek yetkililerden sunucuyu başlatmasını isteyebilirsiniz.</div></div>
+    <div class="faq-item"><div class="faq-question"><span>5. Evimi ve eşyalarımı diğer oyunculardan nasıl korurum?</span><span class="faq-icon">+</span></div><div class="faq-answer">Altın kürek kullanarak bölgenize "Claim" atabilirsiniz. Claimli alanlarda diğer oyuncular blok kıramaz, sandıkları açamaz ve size zarar veremez.</div></div>
+    <div class="faq-item"><div class="faq-question"><span>6. Hile açan birini gördüm, ne yapmalıyım?</span><span class="faq-icon">+</span></div><div class="faq-answer">Hilecinin adını ve net bir video kanıtını alarak resmi Discord sunucumuzdaki #destek (Ticket) kanalından bize ulaştırmalısınız.</div></div>
+    <div class="faq-item"><div class="faq-question"><span>7. TPA tuzağına düştüm ve öldüm, eşyalarım geri verilir mi?</span><span class="faq-icon">+</span></div><div class="faq-answer">TPA tuzağı kurmak kesinlikle yasaktır. Elinizde video kanıtı varsa tuzağı kuran kişi banlanır ve doğrulanabilir eşyalarınız yetkililerce iade edilir.</div></div>
+    <div class="faq-item"><div class="faq-question"><span>8. Kendi rütbemi oyun içinde nasıl yükseltebilirim?</span><span class="faq-icon">+</span></div><div class="faq-answer">Oyun içinde maden kazarak, tarım yaparak veya ticaretle kazandığınız Coin'ler ile rütbe atlayabilirsiniz. Özel VIP rütbeleri ise sitemizdeki Market'ten satılmaktadır.</div></div>
+    <div class="faq-item"><div class="faq-question"><span>9. Sunucuda takas (Trade) sistemi güvenli mi?</span><span class="faq-icon">+</span></div><div class="faq-answer">Evet, güvenli ticaret için oyun içi özel takas komutlarını kullanabilirsiniz. Yere eşya atarak yapılan takaslarda sorumluluk tamamen oyunculara aittir.</div></div>
+    <div class="faq-item"><div class="faq-question"><span>10. Aldığım VIP veya MVP süresi ne zaman biter?</span><span class="faq-icon">+</span></div><div class="faq-answer">Market bölümünde belirtildiği üzere VIP, MVP ve RVIP rütbeleri standart 30 günlüktür. VIP+ paketi ise özel olarak 40 gün süreyle tanımlanır.</div></div>
+    <div class="faq-item"><div class="faq-question"><span>11. Yanlışlıkla başka birine Coin gönderdim, geri alabilir miyim?</span><span class="faq-icon">+</span></div><div class="faq-answer">Hatalı yapılan oyuncular arası coin transferlerine yönetim müdahale etmez. Lütfen komutları yazarken kullanıcı adlarını dikkatli kontrol edin.</div></div>
+    <div class="faq-item"><div class="faq-question"><span>12. Sunucuda lag (gecikme) olduğunda ne yapmalıyım?</span><span class="faq-icon">+</span></div><div class="faq-answer">Aternos sunucularında anlık yoğunluklar olabilir. Büyük kızıltaş sistemlerini kapatmak ve oyun içi chunk mesafenizi düşürmek FPS ve lag durumunuzu rahatlatacaktır.</div></div>
+    <div class="faq-item"><div class="faq-question"><span>13. Discord adresindeki çekilişlere katılım şartı nedir?</span><span class="faq-icon">+</span></div><div class="faq-answer">Discord sunucumuzda aktif olmak ve ilgili duyuru mesajına emoji bırakmak yeterlidir. Bazı özel çekilişlerde oyun içi belirli bir süre aktif olma şartı aranabilir.</div></div>
+    <div class="faq-item"><div class="faq-question"><span>14. Netherdaki portalları kapatmak veya lav dökmek serbest mi?</span><span class="faq-icon">+</span></div><div class="faq-answer">Kesinlikle yasaktır! Oyuncuların geçiş noktalarını (Portal, spawn çevresi vb.) sabote eden kişilerin tüm mülkleri silinir ve sunucudan uzaklaştırılırlar.</div></div>
+    <div class="faq-item"><div class="faq-question"><span>15. Eşyam bir oyun hatası (Bug) yüzünden silindi, ne yapmalıyım?</span><span class="faq-icon">+</span></div><div class="faq-answer">Eğer eşyanızın durduk yere silindiğini kanıtlayan bir ekran görüntüsü veya video kaydınız varsa, Discord'dan talep açarak admin onayıyla eşyanızı geri alabilirsiniz.</div></div>
+    <div class="faq-item"><div class="faq-question"><span>16. Sunucuda klan (Takım) kurma sınırı var mı?</span><span class="faq-icon">+</span></div><div class="faq-answer">Oyun içinde kendi klanınızı kurup arkadaşlarınızla üs inşa edebilirsiniz. Üye sınırları klan seviyenize bağlı olarak oyun içinden yükseltilebilir.</div></div>
+    <div class="faq-item"><div class="faq-question"><span>17. Gerçek para ile oyun parası (Coin) satabilir miyim?</span><span class="faq-icon">+</span></div><div class="faq-answer">Kesinlikle HAYIR. Sunucu dışında gerçek para aktarımıyla oyun içi varlık satışı yapan veya alan herkes istisnasız ve kalıcı olarak banlanır.</div></div>
+    <div class="faq-item"><div class="faq-question"><span>18. Şifremi unuttum, hesabıma nasıl giriş yapacağım?</span><span class="faq-icon">+</span></div><div class="faq-answer">Discord sunucumuzdaki #destek kanalına gelip hesabın size ait olduğunu doğrulayacak kanıtlar sunarak şifrenizin sıfırlanmasını talep edebilirsiniz.</div></div>
+    <div class="faq-item"><div class="faq-question"><span>19. Sunucu kuralları ne sıklıkla güncelleniyor?</span><span class="faq-icon">+</span></div><div class="faq-answer">Kurallar topluluğun ihtiyacına göre anlık veya haftalık güncellenebilir. Değişiklikler Discord üzerinden duyurulur, takip etmek oyuncunun sorumluluğundadır.</div></div>
+    <div class="faq-item"><div class="faq-question"><span>20. Destek taleplerine (Ticket) cevaplanma süresi nedir?</span><span class="faq-icon">+</span></div><div class="faq-answer">Destek ekibimiz gönüllülük esasıyla çalışmaktadır. Talepler genellikle 1 ila 12 saat arasında, kurucular müsait olduğunda ise anında çözüme kavuşturulur.</div></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="rules">
+<div class="container">
+<h2>Sunucu Kanunları</h2>
+<div class="rules-container">
+    <p style="text-align:center; margin-bottom:20px; color:#cbd5e1;">KVA SMP ağında yer alan tüm oyuncular aşağıdaki 100 ana ve alt maddeyi peşinen kabul etmiş sayılır.</p>
+    <div style="text-align: center;">
+        <button class="btn" onclick="toggleRules()" id="rulesToggleBtn">Kuralları Göster/Oku (100+ Madde)</button>
+    </div>
+    
+    <div class="rules-content" id="rulesContent">
+        <div class="rule-item"><strong>Maddeler 1-10 (Genel Düzen):</strong> 1. Küfür, argo, hakaret ve türevi kelimeler süresiz susturma sebebidir. 2. Siyaset, din ve ırkçılık yapmak koşulsuz ban sebebidir. 3. Diğer oyuncuları rahatsız edecek tonda spam veya flood yapmak yasaktır. 4. Sunucu düzenini baltalayacak provokatif hareketlerde bulunulamaz. 5. Yetkilileri gereksiz yere etiketlemek veya meşgul etmek yasaktır. 6. Kayıt dışı (sahte) hesaplarla sunucuya sızmaya çalışmak yasaktır. 7. Kişisel verilerin (isim, soyisim, fotoğraf vb.) paylaşılması ağır cezalandırılır. 8. Sunucu içi huzuru bozan gruplaşmalar engellenecektir. 9. Reklam içerikli kelimelerin veya linklerin paylaşımı kalıcı uzaklaştırma sebebidir. 10. Topluluk ahlakına aykırı her türlü isim (Nick) kullanımı yasaktır.</div>
+        <div class="rule-item"><strong>Maddeler 11-20 (Oyun İçi Mekanikler):</strong> 11. Her türlü hile, X-Ray, killaura kullanımı kalıcı donanım banına (HWID) yol açar. 12. Oyun açıklarından (Bug) yararlanarak haksız kazanç sağlamak yasaktır, tespiti halinde sıfırlama uygulanır. 13. Sunucu performansını düşürecek büyüklükte veya döngüde kontrolsüz kızıltaş (Redstone) sistemleri kurmak yasaktır. 14. Chunk sınırlarını zorlayarak sunucuyu çöktürmeye çalışmak ağır suçtur. 15. TPA tuzağı kurarak oyuncuları öldürmek ve eşyalarını gasp etmek kesinlikle yasaktır. 16. Güvenli alanlarda (Spawn vb.) pvp açmaya zorlayacak mekanikler üretilemez. 17. Orman haritasında rastgele blok kirliliği oluşturmak, ağaçları havada bırakmak yasaktır. 18. Claimli (korumalı) alanların hemen sınırına klan evi veya pusu kuleleri inşa etmek yasaktır. 19. AFK havuzları kullanarak sunucuda yapay olarak kalmak sınırlandırılmıştır. 20. Oyun içi pazar fiyatlarını manipüle ederek ekonomiyi çökertmek cezalandırılır.</div>
+        <div class="rule-item"><strong>Maddeler 21-30 (Claim ve Mülkiyet):</strong> 21. Başka oyuncuların claim sınırlarını kasıtlı olarak lav, su veya pistonla taciz etmek yasaktır. 22. Sahipsiz mülklere dahi olsa estetik dışı, sunucu görüntüsünü bozan yapılar kurulamaz. 23. Claim haklarının illegal yollarla devredilmesi veya satılması yasaktır. 24. Ortak claimlerde yaşanan hırsızlıklardan yönetim sorumlu değildir, sorumluluk claim sahibindedir. 25. Diğer oyuncuların evlerinin altını kazarak maden hatlarını çalmak yasaktır. 26. Kamu yararına ayrılmış yolları veya geçitleri kapatacak yapılar inşa edilemez. 27. Yanlışlıkla atılan iddialar (Claim hataları) için yönetimden geri iade talep edilemez. 28. Sunucu harita sınırlarının dışına çıkmaya çalışmak yasaktır. 29. İzinsiz şekilde diğer oyuncuların tasarımlarını birebir kopyalayıp ticari kazanç sağlamak yasaktır. 30. Nether veya End dünyalarında portalları bloklamak kesinlikle yasaktır.</div>
+        <div class="rule-item"><strong>Maddeler 31-50 (Ekonomi ve Ticaret):</strong> 31. Gerçek para karşılığında oyun içi eşya veya coin satışı yapmak kesinlikle yasaktır, her iki taraf da banlanır. 32. Takas (Trade) sistemini suistimal ederek dolandırıcılık yapmak yasaktır. 33. VIP veya MVP avantajlarını kullanarak normal oyuncuları ezmek, pazar tekelleşmesi kurmak yasaktır. 34. Borç alıp vermelerde yaşanan anlaşmazlıklarda yönetim arabuluculuk yapmaz. 35. Sahte ihale veya çekiliş düzenleyerek oyuncuların parasını toplamak kalıcı cezaya tabidir. 36. Coin aktarımı amacıyla çoklu hesap (Alt Account) kullanımı tespit edilirse tüm hesaplar silinir. 37. Market fiyat listelerinde bilerek manipülatif hatalı ilan açmak yasaktır. 38. Admin market eşyalarını kopyalamaya çalışmak doğrudan uzaklaştırma sebebidir. 39. Etkinlik (Event) ödüllerini haksız yollarla birden fazla kez toplamak yasaktır. 40. Sunucu içi kumar, şans oyunu mekanizmaları kurarak oyuncuları dolandırmak cezalandırılır. 41-50. Bu aralıktaki tüm mali dolandırıcılık teşebbüsleri, hesapların tamamen sıfırlanması ve kalıcı olarak uzaklaştırılmasıyla sonuçlanır.</div>
+        <div class="rule-item"><strong>Maddeler 51-75 (Discord ve İletişim):</strong> 51. Resmi Discord sunucusunda ses kanallarında ses değiştirici kulak tırmalayıcı araçlar kullanılamaz. 52. DM yoluyla sunucu oyuncularına başka sunucuların davet linklerini göndermek yasaktır. 53. Küfürlü veya uygunsuz Discord durum mesajları barındıran kişilerin rolleri alınır. 54. Destek taleplerini gereksiz açmak, dalga geçmek destek sisteminden engellenmenize yol açar. 55. Chat odalarında büyük harfle (CAPS) sürekli yazışmak yasaktır. 56. Yetkililere ısrarlarda bulunmak yasaktır. 57. Discord sunucusundaki odaların amacına uygun kullanılmaması uyarı sebebidir. 58. Bot komutlarını yanlış odalarda spamlamak yasaktır. 59. Sesli kanallarda izinsiz ses kaydı almak ve bunu yaymak yasal suçtur. 60-75. Topluluğun huzurunu kaçıracak tehdit, şantaj unsuru barındıran tüm yazışmalar adli makamlara bildirilebilecek düzeyde olup, kalıcı uzaklaştırma ile sonuçlanır.</div>
+        <div class="rule-item"><strong>Maddeler 76-100 (Yasal Haklar ve Son Hükümler):</strong> 76. Satın alınan VIP, MVP veya market ürünlerinin ücret iadesi kesinlikle yapılmaz. 77. Altyapıdan kaynaklı anlık kesintilerden veya veri kayıplarından sunucuyonetimi sorumlu tutulamaz. 78. Yönetim, kuralları önceden haber vermeksizin değiştirme hakkını saklı tutar. 79. Sunucuda meydana gelebilecek olası yedek yüklemelerinde kaybedilen son saatlik veriler için hak talep edilemez. 80. "Bilmiyordum" kelimesi bir kural ihlali için bahane olarak kabul edilemez. 81. Her oyuncu kendi hesap güvenliğinden sorumludur. 82. Sunucuya yapılan her türlü siber saldırı yasal takiple sonuçlandırılacaktır. 83. Kurallar tüm rütbeler için istisnasız geçerlidir. 84. Kuralları çiğnemeyi alışkanlık haline getiren oyuncuların cezaları katlanacaktır. 85-100. KVA SMP yönetimi, topluluğun refahı adına kurallarda yazmasa dahi etik dışı gördüğü her türlü duruma müdahale etme ve hesabı silme hakkına tek taraflı olarak sahiptir.</div>
+    </div>
+</div>
+</div>
+</section>
+
+<!-- 🛡️ MC BAŞARI KUTUSU HTML -->
+<div id="achievement-box" class="achievement">
+    <div class="achievement-icon">🛡️</div>
+    <div class="achievement-text">
+        <span class="ach-title">BAŞARI KAZANILDI!</span>
+        <span class="ach-desc">KVA SMP: Macera Başlıyor!</span>
+    </div>
+</div>
 
 <footer>
 © 2026 KVA SMP Premium Network | Tüm Hakları Saklıdır.
@@ -228,8 +353,144 @@ footer{text-align:center;padding:40px;background:#05070d; border-top: 1px solid 
 <script>
 function copyIP(){
     navigator.clipboard.writeText("KVASMP1717.aternos.me:44532");
-    alert('IP Adresi Başarıyla Kopyalandı!');
+    
+    const btn = document.getElementById('copyBtn');
+    const orijinalYazi = btn.innerText;
+    btn.innerText = "Kopyalandı! ✔️";
+    btn.style.background = "#55ff55";
+    btn.style.color = "#000";
+    
+    setTimeout(() => {
+        btn.innerText = orijinalYazi;
+        btn.style.background = "#735bf2";
+        btn.style.color = "white";
+    }, 2000);
 }
+
+function toggleRules() {
+    const content = document.getElementById("rulesContent");
+    const btn = document.getElementById("rulesToggleBtn");
+    if (content.style.display === "block") {
+        content.style.display = "none";
+        btn.innerText = "Kuralları Göster/Oku (100+ Madde)";
+    } else {
+        content.style.display = "block";
+        btn.innerText = "Kuralları Gizle";
+    }
+}
+
+// SSS Alanları İçin Açılır Kapanır Tıklama Sistemi (DÜZELTİLDİ)
+document.querySelectorAll('.faq-question').forEach(item => {
+    item.addEventListener('click', () => {
+        const parent = item.parentElement;
+        parent.classList.toggle('active');
+        
+        const answer = parent.querySelector('.faq-answer');
+        if (parent.classList.contains('active')) {
+            answer.style.maxHeight = "500px"; // Kısıtlama kaldırıldı, metin sığar
+        } else {
+            answer.style.maxHeight = "0px";
+        }
+    });
+});
+
+// Kalan Süreyi Formatlama Fonksiyonu
+function formatTime(ms) {
+    let s = Math.floor(ms / 1000);
+    let h = Math.floor(s / 3600);
+    s %= 3600;
+    let m = Math.floor(s / 60);
+    s %= 60;
+    return `${h} saat, ${m} dakika, ${s} saniye`;
+}
+
+// 🎁 KASA AÇMA SİMÜLASYONU KODU (GÜNDE 1 SEFER SINIRLI)
+let kasaAcilabilir = true;
+function openCrate() {
+    if(!kasaAcilabilir) return;
+
+    const img = document.getElementById('crate-img');
+    const txt = document.getElementById('reward-output');
+    
+    // Tarayıcı hafızasından son açılma zamanını kontrol et
+    const sonAcilma = localStorage.getItem('kva_last_crate');
+    const simdi = Date.now();
+    const yirmidortSaat = 24 * 60 * 60 * 1000; // Milisaniye cinsinden 24 saat
+
+    if (sonAcilma && (simdi - sonAcilma < yirmidortSaat)) {
+        const kalanSure = yirmidortSaat - (simdi - sonAcilma);
+        txt.style.color = "#ff5555"; // Hata rengi Kırmızı
+        txt.innerText = `❌ Bugün zaten ödülünü aldın! Tekrar açmak için: ${formatTime(kalanSure)} beklemeniz gerek.`;
+        return;
+    }
+
+    kasaAcilabilir = false;
+    img.classList.add('crate-shake');
+    txt.style.color = "#ffff55";
+    txt.innerText = "Kasa açılıyor...";
+
+    // Minecraft Kasa Ses Efekti
+    try {
+        let ctx = new (window.AudioContext || window.webkitAudioContext)();
+        let osc = ctx.createOscillator();
+        let gain = ctx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(150, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(400, ctx.currentTime + 0.5);
+        gain.gain.setValueAtTime(0.3, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.01, ctx.currentTime + 0.5);
+        osc.connect(gain); gain.connect(ctx.destination);
+        osc.start(); osc.stop(ctx.currentTime + 0.5);
+    } catch(e){}
+
+    setTimeout(() => {
+        img.classList.remove('crate-shake');
+        
+        const oduller = [
+            "💎 +500.000 Sunucu Coin Kazandın!",
+            "⚔️ Günlük Başlangıç Kiti Kazandın!",
+            "👑 1 Günlük VIP Deneyimi Kazandın!",
+            "🍎 16 Adet Büyülü Altın Elma Kazandın!",
+            "💰 +250.000 Sunucu Coin Kazandın!",
+            "🛡️ Koruma IV Demir Set Kazandın!"
+        ];
+        
+        const rastgeleOdul = oduller[Math.floor(Math.random() * oduller.length)];
+        txt.style.color = "#55ff55"; // Başarı rengi Yeşil
+        txt.innerText = rastgeleOdul;
+        
+        // Yeni açılış zamanını tarayıcıya kaydet
+        localStorage.setItem('kva_last_crate', Date.now());
+
+        // Ödül çıkma sesi
+        try {
+            let ctx = new (window.AudioContext || window.webkitAudioContext)();
+            let osc = ctx.createOscillator();
+            let gain = ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(800, ctx.currentTime);
+            gain.gain.setValueAtTime(0.2, ctx.currentTime);
+            gain.gain.exponentialRampToValueAtTime(0.01, ctx.currentTime + 0.3);
+            osc.connect(gain); gain.connect(ctx.destination);
+            osc.start(); osc.stop(ctx.currentTime + 0.3);
+        } catch(e){}
+
+        kasaAcilabilir = true;
+    }, 1500);
+}
+
+// 🛡️ BAŞARI KUTUSU GÖSTERİM KODU
+window.addEventListener('DOMContentLoaded', () => {
+    setTimeout(() => {
+        const achBox = document.getElementById('achievement-box');
+        if(achBox) {
+            achBox.classList.add('show');
+            setTimeout(() => {
+                achBox.classList.remove('show');
+            }, 6000);
+        }
+    }, 2000);
+});
 </script>
 
 </body>
